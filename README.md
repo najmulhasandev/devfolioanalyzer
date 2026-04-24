@@ -4,7 +4,7 @@
 
 # DevFolio Analyzer – AI GitHub Profile Analyzer & Developer Portfolio Review Tool
 
-**AI-powered GitHub profile analyzer and portfolio analysis tool that evaluates developer profiles, provides recruiter-style feedback, and helps improve your GitHub profile, portfolio, and overall developer score.**
+**AI-powered GitHub profile analyzer and portfolio analysis tool that evaluates developer profiles, provides recruiter-style feedback, and helps dev to improve their GitHub profile, portfolio, and overall developer score.**
 
 <br />
 
