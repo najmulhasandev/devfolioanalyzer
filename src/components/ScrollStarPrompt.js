@@ -1,3 +1,4 @@
+import { safeStorage } from '../utils/safeStorage';
 "use client";
 
 import { useEffect, useState } from "react";
@@ -6,7 +7,7 @@ export default function ScrollStarPrompt() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const dismissed = localStorage.getItem("starPromptClosed");
+    const dismissed = safeStorage.get("starPromptClosed");
     if (dismissed) return;
 
     let triggered = false;
@@ -40,7 +41,7 @@ export default function ScrollStarPrompt() {
   }, []);
 
   const handleClose = () => {
-    localStorage.setItem("starPromptClosed", "true");
+    safeStorage.set("starPromptClosed", "true");
     setShow(false);
   };
 

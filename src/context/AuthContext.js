@@ -1,3 +1,4 @@
+import { safeStorage } from '../utils/safeStorage';
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
 // Navbar and Sidebar import { AuthContext }; pages use useAuth() — both valid.
@@ -13,16 +14,16 @@ export const AuthProvider = ({ children }) => {
   // Rehydrate from localStorage on mount
   useEffect(() => {
     try {
-      const storedToken = localStorage.getItem('devfolio_token');
-      const storedUser  = localStorage.getItem('devfolio_user');
+      const storedToken = safeStorage.get('devfolio_token');
+      const storedUser  = safeStorage.get('devfolio_user');
       if (storedToken && storedUser) {
         setToken(storedToken);
         setUser(JSON.parse(storedUser));
       }
     } catch {
       // Corrupted storage — clear it
-      localStorage.removeItem('devfolio_token');
-      localStorage.removeItem('devfolio_user');
+      safeStorage.remove('devfolio_token');
+      safeStorage.remove('devfolio_user');
     } finally {
       setLoading(false);
     }
@@ -40,15 +41,15 @@ export const AuthProvider = ({ children }) => {
   const login = (userData, authToken) => {
     setUser(userData);
     setToken(authToken);
-    localStorage.setItem('devfolio_token', authToken);
-    localStorage.setItem('devfolio_user', JSON.stringify(userData));
+    safeStorage.set('devfolio_token', authToken);
+    safeStorage.set('devfolio_user', JSON.stringify(userData));
   };
 
   const logout = () => {
     setUser(null);
     setToken(null);
-    localStorage.removeItem('devfolio_token');
-    localStorage.removeItem('devfolio_user');
+    safeStorage.remove('devfolio_token');
+    safeStorage.remove('devfolio_user');
   };
 
   const value = { user, token, loading, login, loginWithToken, logout };

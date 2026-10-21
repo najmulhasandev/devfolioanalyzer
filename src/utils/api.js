@@ -1,3 +1,4 @@
+import { safeStorage } from './safeStorage';
 import axios from 'axios';
 
 const api = axios.create({
@@ -7,7 +8,7 @@ const api = axios.create({
 
 // Attach token to every request if present
 api.interceptors.request.use((config) => {
-  const token = localStorage.getItem('devfolio_token');
+  const token = safeStorage.get('devfolio_token');
   if (token) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });

@@ -1,3 +1,4 @@
+import { safeStorage } from '../utils/safeStorage';
 import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
@@ -10,7 +11,7 @@ export default function AuthSuccess() {
     const token = new URLSearchParams(window.location.search).get('token');
     if (!token) { navigate('/login?error=missing_token', { replace: true }); return; }
 
-    localStorage.setItem('token', token);
+    safeStorage.set('devfolio_token', token);
 
     loginWithToken(token)
       .then(() => navigate('/dashboard', { replace: true }))
