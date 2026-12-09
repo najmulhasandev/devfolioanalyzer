@@ -155,7 +155,7 @@ export default function Analyze() {
             type="text"
             value={githubUsername}
             onChange={e => setGithubUsername(e.target.value)}
-            placeholder="e.g. najmulcodes"
+            placeholder="e.g. najmulhasandev"
             style={{ paddingLeft: 44 }}
           />
         </div>
