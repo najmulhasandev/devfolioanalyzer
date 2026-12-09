@@ -792,7 +792,7 @@ export default function AnalysisResult({ result }) {
           fontSize: '0.75rem',
           color: 'var(--text-light)',
         }}>
-          {aiGenerated ? '✦ Dev bY najmulcodes' : '⚡ Rule-based analysis'}
+          {aiGenerated ? '✦ Dev bY najmulhasandev' : '⚡ Rule-based analysis'}
         </span>
         <span style={{
           fontFamily: 'var(--font-ui)',

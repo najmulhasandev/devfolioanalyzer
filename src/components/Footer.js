@@ -34,7 +34,7 @@ export default function Footer() {
           </p>
           <div style={styles.socialRow}>
             <a
-              href="https://github.com/najmulcodes"
+              href="https://github.com/najmulhasandev"
               target="_blank" rel="noreferrer"
               style={styles.socialLink}
               aria-label="GitHub"
@@ -44,7 +44,7 @@ export default function Footer() {
               </svg>
             </a>
             <a
-              href="https://linkedin.com/in/najmulcodes"
+              href="https://linkedin.com/in/najmulhasandev"
               target="_blank" rel="noreferrer"
               style={styles.socialLink}
               aria-label="LinkedIn"
@@ -73,7 +73,7 @@ export default function Footer() {
           <a href="https://najmul-portfolio-six.vercel.app" style={styles.footerLinkA}>
             Portfolio of DEV
           </a>
-          <a href="https://github.com/najmulcodes/devfolio-analyzer" target="_blank" rel="noreferrer" style={styles.footerLinkA}>
+          <a href="https://github.com/najmulhasandev/devfolioanalyzer" target="_blank" rel="noreferrer" style={styles.footerLinkA}>
             View on GitHub
             </a>
         </div>
@@ -82,7 +82,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div style={styles.bottomBar}>
         <span>© {year} DevFolio Analyzer.All rights reserved.</span>
-        <span style={styles.bottomRight}>Made by najmulcodes</span>
+        <span style={styles.bottomRight}>Made by najmulhasandev</span>
       </div>
     </footer>
   );

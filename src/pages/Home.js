@@ -116,7 +116,7 @@ export default function Home() {
                 </svg>
               </div>
               {[
-                { initials: 'NJ', name: '@najmulcodes',    score: 91, pct: '91%', bg: '#f59e0b' },
+                { initials: 'NJ', name: '@najmulhasandev',    score: 91, pct: '91%', bg: '#f59e0b' },
                 { initials: 'PR', name: '@ProgrammingHero1', score: 78, pct: '78%', bg: '#6366f1' },
               ].map(r => (
                 <div key={r.name} style={styles.mockRow}>

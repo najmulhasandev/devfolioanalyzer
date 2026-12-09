@@ -54,7 +54,7 @@ export default function ScrollStarPrompt() {
       <p>Enjoying this? Support the project ⭐</p>
 
       <a
-        href="https://github.com/najmulcodes/devfolioanalyzer"
+        href="https://github.com/najmulhasandev/devfolioanalyzer"
         target="_blank"
         rel="noopener noreferrer"
       >

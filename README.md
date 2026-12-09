@@ -139,8 +139,8 @@ Guest mode is intentional. Users can run a full analysis without an account; the
 ### Setup
 
 ```bash
-git clone https://github.com/najmulcodes/devfolio-analyzer.git
-cd devfolio-analyzer
+git clone https://github.com/najmulhasandev/devfolioanalyzer.git
+cd devfolioanalyzer
 npm install
 cp .env.example .env
 ```
@@ -213,7 +213,7 @@ PRs should include a clear description of what changed and why. Screenshots for 
 
 ## License
 
-MIT © 2026 [najmulcodes](https://github.com/najmulcodes)
+MIT © 2026 [najmulhasandev](https://github.com/najmulhasandev)
 
 <!--
 SEO Keywords:
