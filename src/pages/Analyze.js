@@ -54,8 +54,8 @@ function LoadingSteps() {
             <div key={i} style={{ ...s.step, opacity: i > activeStep ? 0.35 : 1 }}>
               <div style={{
                 ...s.stepDot,
-                background: done ? '#22c55e' : active ? '#f59e0b' : 'rgba(180,140,90,0.2)',
-                boxShadow: active ? '0 0 0 4px rgba(245,158,11,0.15)' : 'none',
+                background: done ? '#22c55e' : active ? '#f5c542' : 'rgba(255,255,255,0.1)',
+                boxShadow: active ? '0 0 0 4px rgba(245,197,66,0.15)' : 'none',
               }}>
                 {done
                   ? <svg width="10" height="10" fill="none" stroke="white" strokeWidth="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
@@ -184,7 +184,7 @@ export default function Analyze() {
 
     <div style={s.formFooter}>
       <button type="submit" disabled={loading} className="btn-primary">
-        {loading ? <Spinner size={16} color="white" /> : 'Analyze Profile'}
+        {loading ? <Spinner size={16} color="#111" /> : 'Analyze Profile'}
       </button>
     </div>
 
@@ -198,7 +198,7 @@ export default function Analyze() {
 }
 
 const s = {
-  page: { display: 'flex', flexDirection: 'column', gap: 20, fontFamily: 'Poppins, sans-serif'},
+  page: { display: 'flex', flexDirection: 'column', gap: 20, fontFamily: 'Inter, sans-serif'},
   headerWrap: { display: 'flex', justifyContent: 'space-between' },
   breadcrumb: { fontSize: 11 },
   title: { fontSize: 30 },
@@ -215,7 +215,7 @@ aiBadge: {
   fontWeight: 600,
   letterSpacing: '0.02em',
 
-  color: '#b45309',
+  color: '#f5c542',
 
   backdropFilter: 'blur(6px)',
   WebkitBackdropFilter: 'blur(6px)',
@@ -224,13 +224,13 @@ aiBadgeDot: {
   width: 6,
   height: 6,
   borderRadius: '50%',
-  background: '#f59e0b',
+  background: '#f5c542',
   flexShrink: 0,
 
   boxShadow: `
-    0 0 4px #f59e0b,
-    0 0 6px rgba(245,158,11,0.7),
-    0 0 8px rgba(245,158,11,0.5)
+    0 0 4px #f5c542,
+    0 0 6px rgba(245,197,66,0.7),
+    0 0 8px rgba(245,197,66,0.5)
   `,
 
   animation: 'pulseGlow 2s ease-in-out infinite',

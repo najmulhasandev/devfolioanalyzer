@@ -23,12 +23,12 @@ const CustomTooltip = ({ active, payload, label }) => {
   if (!active || !payload?.length) return null;
   return (
     <div style={{
-      background: 'rgba(255,255,255,0.95)', backdropFilter: 'blur(12px)',
-      border: '1px solid rgba(245,158,11,0.2)', borderRadius: 12,
-      padding: '10px 14px', fontSize: 13, boxShadow: '0 8px 24px rgba(160,110,50,0.14)',
+      background: 'rgba(15,18,24,0.96)', backdropFilter: 'blur(12px)',
+      border: '1px solid rgba(245,197,66,0.2)', borderRadius: 12,
+      padding: '10px 14px', fontSize: 13, boxShadow: '0 8px 24px rgba(0,0,0,0.5)',
     }}>
-      <div style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700, color: '#1a1207', marginBottom: 3 }}>{label}</div>
-      <div style={{ color: '#f59e0b', fontWeight: 600, fontFamily: 'monospace, sans-serif' }}>Score: {payload[0].value}</div>
+      <div style={{ fontFamily: 'Inter, sans-serif', fontWeight: 700, color: '#f3f3f5', marginBottom: 3 }}>{label}</div>
+      <div style={{ color: '#f5c542', fontWeight: 600, fontFamily: 'monospace, sans-serif' }}>Score: {payload[0].value}</div>
     </div>
   );
 };
@@ -37,7 +37,7 @@ function ScoreBar({ score }) {
   const color = getScoreColor(score);
   return (
     <div style={{ flex: 1 }}>
-      <div style={{ height: 6, background: 'rgba(180,140,90,0.12)', borderRadius: 3, overflow: 'hidden' }}>
+      <div style={{ height: 6, background: 'rgba(255,255,255,0.06)', borderRadius: 3, overflow: 'hidden' }}>
         <div style={{
           height: '100%', width: `${score}%`, background: color,
           borderRadius: 3, transition: 'width 0.8s ease',
@@ -82,8 +82,8 @@ if (error) {
           <div style={s.emptyGlow} />
           <div style={s.emptyIconWrap}>
             {!user
-              ? <svg width="28" height="28" fill="none" stroke="#f59e0b" strokeWidth="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-              : <svg width="28" height="28" fill="none" stroke="#f59e0b" strokeWidth="1.8" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              ? <svg width="28" height="28" fill="none" stroke="#f5c542" strokeWidth="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              : <svg width="28" height="28" fill="none" stroke="#f5c542" strokeWidth="1.8" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             }
           </div>
           <h2 style={s.emptyTitle}>{!user ? 'Analyze Any Developer' : 'Run Your First Analysis'}</h2>
@@ -153,17 +153,17 @@ if (error) {
             <AreaChart data={stats?.chartData || []} margin={{ top: 4, right: 8, left: -20, bottom: 0 }}>
               <defs>
                 <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#f59e0b" stopOpacity="0.22" />
-                  <stop offset="100%" stopColor="#f59e0b" stopOpacity="0" />
+                  <stop offset="0%" stopColor="#f5c542" stopOpacity="0.22" />
+                  <stop offset="100%" stopColor="#f5c542" stopOpacity="0" />
                 </linearGradient>
               </defs>
-              <CartesianGrid strokeDasharray="3 3" stroke="rgba(180,140,90,0.1)" vertical={false} />
+              <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" vertical={false} />
               <XAxis dataKey="date" tick={{ fontSize: 10.5, fill: '#b0a090', fontFamily: 'monospace' }} axisLine={false} tickLine={false} />
               <YAxis domain={[0, 100]} tick={{ fontSize: 10.5, fill: '#b0a090', fontFamily: 'monospace' }} axisLine={false} tickLine={false} />
-              <Tooltip content={<CustomTooltip />} cursor={{ stroke: 'rgba(245,158,11,0.2)', strokeWidth: 1 }} />
-              <Area type="monotone" dataKey="score" stroke="#f59e0b" strokeWidth={2.2}
-                fill="url(#areaGrad)" dot={{ r: 3.5, fill: '#f59e0b', strokeWidth: 0 }}
-                activeDot={{ r: 5, fill: '#f59e0b', stroke: 'white', strokeWidth: 2 }}
+              <Tooltip content={<CustomTooltip />} cursor={{ stroke: 'rgba(245,197,66,0.2)', strokeWidth: 1 }} />
+              <Area type="monotone" dataKey="score" stroke="#f5c542" strokeWidth={2.2}
+                fill="url(#areaGrad)" dot={{ r: 3.5, fill: '#f5c542', strokeWidth: 0 }}
+                activeDot={{ r: 5, fill: '#f5c542', stroke: '#0f1218', strokeWidth: 2 }}
               />
             </AreaChart>
           </ResponsiveContainer>
@@ -181,7 +181,7 @@ if (error) {
               <div key={row.id || i} style={s.performer}>
                 <div style={{
                   ...s.performerRank,
-                  background: i === 0 ? '#f59e0b' : i === 1 ? 'rgba(255,255,255,0.15)' : 'rgba(255,255,255,0.07)',
+                  background: i === 0 ? '#f5c542' : i === 1 ? 'rgba(255,255,255,0.15)' : 'rgba(255,255,255,0.07)',
                   color: i === 0 ? '#1a1207' : 'rgba(255,255,255,0.5)',
                 }}>
                   {i + 1}
@@ -209,8 +209,8 @@ if (error) {
           <button
             onClick={() => navigate('/analyze')}
             style={s.darkCta}
-            onMouseEnter={e => { e.currentTarget.style.background = 'rgba(245,158,11,0.2)'; }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'rgba(245,158,11,0.1)'; }}
+            onMouseEnter={e => { e.currentTarget.style.background = 'rgba(245,197,66,0.2)'; }}
+            onMouseLeave={e => { e.currentTarget.style.background = 'rgba(245,197,66,0.1)'; }}
           >
             {Icons.analyze}
             Analyze New Profile
@@ -257,13 +257,13 @@ if (error) {
                       </div>
                     </td>
                     <td>
-                      <span style={{ fontFamily: 'Poppins, sans-serif', fontSize: 17, fontWeight: 800, color: getScoreColor(row.score) }}>
+                      <span style={{ fontFamily: 'Inter, sans-serif', fontSize: 17, fontWeight: 800, color: getScoreColor(row.score) }}>
                         {row.score}
                       </span>
                       <span style={{ fontSize: 11, color: 'var(--text-300)', marginLeft: 2 }}>/100</span>
                     </td>
                     <td style={{ width: 120 }}>
-                      <div style={{ height: 6, background: 'rgba(180,140,90,0.12)', borderRadius: 3, overflow: 'hidden', width: 110 }}>
+                      <div style={{ height: 6, background: 'rgba(255,255,255,0.06)', borderRadius: 3, overflow: 'hidden', width: 110 }}>
                         <div style={{ height: '100%', width: `${row.score}%`, background: getScoreColor(row.score), borderRadius: 3, transition: 'width 0.8s ease' }} />
                       </div>
                     </td>
@@ -272,8 +272,8 @@ if (error) {
                       <button
                         onClick={() => navigate(`/analyze?user=${row.username}`)}
                         style={s.rerunBtn}
-                        onMouseEnter={e => { e.currentTarget.style.background = 'rgba(245,158,11,0.16)'; }}
-                        onMouseLeave={e => { e.currentTarget.style.background = 'rgba(245,158,11,0.08)'; }}
+                        onMouseEnter={e => { e.currentTarget.style.background = 'rgba(245,197,66,0.16)'; }}
+                        onMouseLeave={e => { e.currentTarget.style.background = 'rgba(245,197,66,0.08)'; }}
                       >
                         Re-run
                       </button>
@@ -294,7 +294,7 @@ const s = {
 
   pageHeader: { display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' },
   pageBreadcrumb: { fontFamily: 'monospace, sans-serif', fontSize: 11, fontWeight: 600, color: 'var(--text-300)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 4 },
-  pageTitle: { fontFamily: 'Poppins, sans-serif', fontSize: 30, fontWeight: 800, color: 'var(--text-900)', letterSpacing: '-0.03em' },
+  pageTitle: { fontFamily: 'Inter, sans-serif', fontSize: 30, fontWeight: 800, color: 'var(--text-900)', letterSpacing: '-0.03em' },
   pageSub: { fontSize: 13.5, color: 'var(--text-500)', marginTop: 3, fontFamily: 'monospace, sans-serif' },
 
   errorBox: { background: 'rgba(239,68,68,0.07)', color: '#ef4444', padding: '11px 16px', borderRadius: 12, fontSize: 13 },
@@ -305,37 +305,37 @@ const s = {
   chartCard: { padding: '24px 24px 16px' },
   chartHeader: { display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 18 },
   chartLabel: { fontFamily: 'monospace, sans-serif', fontSize: 12, fontWeight: 500, color: 'var(--text-300)', textTransform: 'uppercase', letterSpacing: '0.07em', marginBottom: 5 },
-  chartBigNum: { fontFamily: 'Poppins, sans-serif', fontSize: 40, fontWeight: 800, color: 'var(--text-900)', lineHeight: 1, letterSpacing: '-0.04em' },
+  chartBigNum: { fontFamily: 'Inter, sans-serif', fontSize: 40, fontWeight: 800, color: 'var(--text-900)', lineHeight: 1, letterSpacing: '-0.04em' },
   chartUnit: { fontSize: 18, fontWeight: 600, color: 'var(--text-300)' },
   chartBadge: {
-    background: 'rgba(245,158,11,0.1)', color: '#92400e',
+    background: 'rgba(245,197,66,0.1)', color: '#f5c542',
     fontFamily: 'monospace, sans-serif', fontSize: 11, fontWeight: 600,
     padding: '5px 12px', borderRadius: 20, letterSpacing: '0.02em',
   },
 
   darkPanel: { padding: '24px 22px', display: 'flex', flexDirection: 'column', gap: 18 },
   darkPanelHeader: { display: 'flex', alignItems: 'center', justifyContent: 'space-between' },
-  darkTitle: { fontFamily: 'Poppins, sans-serif', fontSize: 17, fontWeight: 700, color: 'white' },
-  darkBadge: { fontFamily: 'monospace, sans-serif', fontSize: 11, color: 'rgba(245,158,11,0.6)', textTransform: 'uppercase', letterSpacing: '0.07em' },
+  darkTitle: { fontFamily: 'Inter, sans-serif', fontSize: 17, fontWeight: 700, color: 'white' },
+  darkBadge: { fontFamily: 'monospace, sans-serif', fontSize: 11, color: 'rgba(245,197,66,0.6)', textTransform: 'uppercase', letterSpacing: '0.07em' },
   performerList: { display: 'flex', flexDirection: 'column', gap: 14 },
   performer: { display: 'flex', alignItems: 'center', gap: 10 },
   performerRank: {
     width: 22, height: 22, borderRadius: '50%', display: 'flex',
     alignItems: 'center', justifyContent: 'center',
-    fontSize: 10, fontFamily: 'Poppins, sans-serif', fontWeight: 800, flexShrink: 0,
+    fontSize: 10, fontFamily: 'Inter, sans-serif', fontWeight: 800, flexShrink: 0,
   },
   performerAva: {
     width: 32, height: 32, borderRadius: '50%', flexShrink: 0,
-    background: 'rgba(245,158,11,0.2)', color: '#f59e0b',
+    background: 'rgba(245,197,66,0.2)', color: '#f5c542',
     display: 'flex', alignItems: 'center', justifyContent: 'center',
-    fontSize: 12, fontWeight: 700, fontFamily: 'Poppins, sans-serif',
+    fontSize: 12, fontWeight: 700, fontFamily: 'Inter, sans-serif',
   },
   performerInfo: { flex: 1, display: 'flex', flexDirection: 'column', gap: 5 },
   performerName: { fontSize: 12.5, fontWeight: 600, color: 'rgba(255,255,255,0.85)', fontFamily: 'monospace, sans-serif' },
-  performerScore: { fontFamily: 'Poppins, sans-serif', fontSize: 16, fontWeight: 800, flexShrink: 0 },
+  performerScore: { fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 800, flexShrink: 0 },
   darkCta: {
     width: '100%', padding: '10px', borderRadius: 12, border: 'none',
-    background: 'rgba(245,158,11,0.1)', color: '#f59e0b',
+    background: 'rgba(245,197,66,0.1)', color: '#f5c542',
     fontFamily: 'monospace, sans-serif', fontSize: 13, fontWeight: 600,
     cursor: 'pointer', transition: 'background 0.2s ease', display: 'flex',
     alignItems: 'center', justifyContent: 'center', gap: 7, marginTop: 'auto',
@@ -343,16 +343,16 @@ const s = {
 
   tableCard: { padding: '22px 24px' },
   tableHeader: { display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 18, gap: 12 },
-  tableTitle: { fontFamily: 'Poppins, sans-serif', fontSize: 16, fontWeight: 700, color: 'var(--text-900)' },
+  tableTitle: { fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 700, color: 'var(--text-900)' },
   tableSub: { fontSize: 12, color: 'var(--text-300)', marginTop: 2, fontFamily: 'monospace, sans-serif' },
   tableAva: {
     width: 30, height: 30, borderRadius: '50%',
     display: 'flex', alignItems: 'center', justifyContent: 'center',
-    fontSize: 12, fontWeight: 700, flexShrink: 0, fontFamily: 'Poppins, sans-serif',
+    fontSize: 12, fontWeight: 700, flexShrink: 0, fontFamily: 'Inter, sans-serif',
   },
   rerunBtn: {
     padding: '5px 14px', borderRadius: 8, border: 'none',
-    background: 'rgba(245,158,11,0.08)', color: '#92400e',
+    background: 'rgba(245,197,66,0.08)', color: '#f5c542',
     fontSize: 12, fontWeight: 600, cursor: 'pointer', transition: 'background 0.2s ease',
     fontFamily: 'monospace, sans-serif',
   },
@@ -361,14 +361,14 @@ const s = {
   emptyCard: { padding: '56px 48px', textAlign: 'center', maxWidth: 460, position: 'relative', overflow: 'hidden' },
   emptyGlow: {
     position: 'absolute', width: 300, height: 300, borderRadius: '50%', pointerEvents: 'none',
-    background: 'radial-gradient(circle, rgba(245,158,11,0.1) 0%, transparent 70%)',
+    background: 'radial-gradient(circle, rgba(245,197,66,0.1) 0%, transparent 70%)',
     top: '50%', left: '50%', transform: 'translate(-50%,-50%)',
   },
   emptyIconWrap: {
     width: 64, height: 64, borderRadius: '50%', margin: '0 auto 22px',
-    background: 'rgba(245,158,11,0.1)', display: 'flex',
+    background: 'rgba(245,197,66,0.1)', display: 'flex',
     alignItems: 'center', justifyContent: 'center', position: 'relative',
   },
   emptyTitle: { fontFamily: 'Syne, sans-serif', fontSize: 24, fontWeight: 800, color: 'var(--text-900)', marginBottom: 12, letterSpacing: '-0.02em' },
-  emptySub: { fontSize: 14, color: 'var(--text-500)', lineHeight: 1.7, marginBottom: 28, fontFamily: 'Poppins, sans-serif' },
+  emptySub: { fontSize: 14, color: 'var(--text-500)', lineHeight: 1.7, marginBottom: 28, fontFamily: 'Inter, sans-serif' },
 };

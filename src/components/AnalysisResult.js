@@ -87,9 +87,9 @@ function FeedbackList({ items, type }) {
   if (!items?.length) return null;
 
   const config = {
-    strengths:   { color: '#22c55e', bg: '#f0fdf4', border: '#bbf7d0', icon: '✓' },
-    weaknesses:  { color: '#ef4444', bg: '#fef2f2', border: '#fecaca', icon: '!' },
-    suggestions: { color: '#f59e0b', bg: '#fffbeb', border: '#fde68a', icon: '→' },
+    strengths:   { color: '#22c55e', bg: 'rgba(34,197,94,0.08)', border: 'rgba(34,197,94,0.25)', icon: '✓' },
+    weaknesses:  { color: '#ef4444', bg: 'rgba(239,68,68,0.08)', border: 'rgba(239,68,68,0.25)', icon: '!' },
+    suggestions: { color: '#f5c542', bg: 'rgba(245,197,66,0.08)', border: 'rgba(245,197,66,0.28)', icon: '→' },
   }[type];
 
   return (
@@ -199,15 +199,15 @@ function PortfolioSignalGrid({ portfolioData }) {
           alignItems: 'center',
           gap: 8,
           padding: '9px 12px',
-          background: value ? '#f0fdf4' : '#fef2f2',
-          border: `1px solid ${value ? '#bbf7d0' : '#fecaca'}`,
+          background: value ? 'rgba(34,197,94,0.08)' : 'rgba(239,68,68,0.08)',
+          border: `1px solid ${value ? 'rgba(34,197,94,0.25)' : 'rgba(239,68,68,0.25)'}`,
           borderRadius: 'var(--radius-md)',
         }}>
           <span style={{ fontSize: '0.875rem' }}>{icon}</span>
           <span style={{
             fontFamily: 'var(--font-ui)',
             fontSize: '0.8rem',
-            color: value ? '#166534' : '#991b1b',
+            color: value ? '#6ee7a0' : '#ff9c9c',
             flex: 1,
           }}>
             {label}
@@ -244,7 +244,7 @@ function ScoreHeader({ score, label, sub, isAI }) {
       alignItems: 'center',
       gap: 20,
       padding: '20px 24px',
-      background: `linear-gradient(135deg, var(--orange-pale) 0%, #fff 60%)`,
+      background: `linear-gradient(135deg, var(--orange-pale) 0%, #0f1218 60%)`,
       borderBottom: '1px solid var(--card-border)',
     }}>
       <ScoreRing score={score} size={80} stroke={7} />
@@ -597,7 +597,7 @@ export default function AnalysisResult({ result }) {
           gridTemplateColumns: '1fr 1fr 1fr',
           gap: 0,
           borderBottom: '1px solid var(--card-border)',
-          background: 'linear-gradient(135deg, var(--orange-pale), #fff)',
+          background: 'linear-gradient(135deg, var(--orange-pale), #0f1218)',
         }}>
           {/* GitHub score */}
           <div style={{
@@ -631,7 +631,7 @@ export default function AnalysisResult({ result }) {
             flexDirection: 'column',
             alignItems: 'center',
             justifyContent: 'center',
-            background: 'rgba(245,158,11,0.04)',
+            background: 'rgba(245,197,66,0.04)',
           }}>
             <div style={{ fontFamily: 'var(--font-ui)', fontSize: '0.7rem', color: 'var(--text-light)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
               Combined Score

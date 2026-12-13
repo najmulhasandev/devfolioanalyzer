@@ -6,9 +6,9 @@ import { AuthContext } from '../context/AuthContext';
 /* ── Inline logo SVG — matches favicon, scalable ───────────────────── */
 const LogoMark = () => (
   <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect width="32" height="32" rx="8" fill="#f59e0b"/>
-    <path d="M10 11L5 16L10 21" stroke="#1f2937" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M22 11L27 16L22 21" stroke="#1f2937" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <rect width="32" height="32" rx="8" fill="#f5c542"/>
+    <path d="M10 11L5 16L10 21" stroke="#111" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M22 11L27 16L22 21" stroke="#111" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
     <path d="M13.5 16.5L15.5 18.5L19 14" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
   </svg>
 );
@@ -54,12 +54,12 @@ export default function Navbar() {
         zIndex: 1000,
         padding: scrolled ? '10px 0' : '14px 0',
         background: scrolled
-          ? 'rgba(253, 246, 239, 0.92)'
-          : 'rgba(253, 246, 239, 0.75)',
+          ? 'rgba(5, 7, 10, 0.88)'
+          : 'rgba(5, 7, 10, 0.6)',
         backdropFilter: 'blur(12px)',
         WebkitBackdropFilter: 'blur(12px)',
-        borderBottom: scrolled ? '1px solid #f0e4d4' : '1px solid transparent',
-        boxShadow: scrolled ? '0 2px 12px rgba(0,0,0,0.06)' : 'none',
+        borderBottom: scrolled ? '1px solid #1c2027' : '1px solid transparent',
+        boxShadow: scrolled ? '0 2px 12px rgba(0,0,0,0.5)' : 'none',
         transition: 'all 0.25s ease',
       }}>
         <div style={{
@@ -169,17 +169,17 @@ export default function Navbar() {
                   padding: '8px 20px',
                   borderRadius: 'var(--radius-md)',
                   background: 'linear-gradient(135deg, var(--orange), var(--orange-light))',
-                  color: 'white',
+                  color: '#111',
                   textDecoration: 'none',
-                  boxShadow: '0 2px 8px rgba(245,158,11,0.3)',
+                  boxShadow: '0 2px 8px rgba(245,197,66,0.3)',
                   transition: 'all 0.2s ease',
                 }}
                 onMouseEnter={e => {
-                  e.currentTarget.style.boxShadow = '0 4px 16px rgba(245,158,11,0.45)';
+                  e.currentTarget.style.boxShadow = '0 4px 16px rgba(245,197,66,0.45)';
                   e.currentTarget.style.transform = 'translateY(-1px)';
                 }}
                 onMouseLeave={e => {
-                  e.currentTarget.style.boxShadow = '0 2px 8px rgba(245,158,11,0.3)';
+                  e.currentTarget.style.boxShadow = '0 2px 8px rgba(245,197,66,0.3)';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -228,7 +228,7 @@ export default function Navbar() {
           right: 0,
           bottom: 0,
           zIndex: 999,
-          background: 'rgba(253, 246, 239, 0.98)',
+          background: 'rgba(8, 10, 14, 0.98)',
           backdropFilter: 'blur(12px)',
           padding: '24px',
           display: 'flex',
@@ -283,7 +283,7 @@ export default function Navbar() {
                 padding: '14px 16px',
                 borderRadius: 'var(--radius-md)',
                 background: 'linear-gradient(135deg, var(--orange), var(--orange-light))',
-                color: 'white',
+                color: '#111',
                 textDecoration: 'none',
                 textAlign: 'center',
               }}

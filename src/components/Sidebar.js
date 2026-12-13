@@ -5,9 +5,9 @@ import { AuthContext } from '../context/AuthContext';
 
 const LogoMark = () => (
   <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect width="32" height="32" rx="8" fill="#f59e0b"/>
-    <path d="M10 11L5 16L10 21" stroke="#1f2937" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M22 11L27 16L22 21" stroke="#1f2937" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <rect width="32" height="32" rx="8" fill="#f5c542"/>
+    <path d="M10 11L5 16L10 21" stroke="#111" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M22 11L27 16L22 21" stroke="#111" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
     <path d="M13.5 16.5L15.5 18.5L19 14" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
   </svg>
 );
@@ -76,7 +76,7 @@ export default function Sidebar({ className = "", onNavigate })
               borderRadius: 'var(--radius-md)',
               textDecoration: 'none',
               marginBottom: 4,
-              background: isActive(to) ? 'rgba(245,158,11,0.15)' : 'transparent',
+              background: isActive(to) ? 'rgba(245,197,66,0.15)' : 'transparent',
               color: isActive(to) ? 'var(--orange)' : 'var(--sidebar-text)',
               transition: 'all 0.2s ease',
             }}
@@ -150,7 +150,7 @@ export default function Sidebar({ className = "", onNavigate })
               cursor: 'pointer',
               transition: 'all 0.2s ease',
             }}
-            onMouseEnter={e => e.currentTarget.style.background = 'rgba(245,158,11,0.2)'}
+            onMouseEnter={e => e.currentTarget.style.background = 'rgba(245,197,66,0.2)'}
             onMouseLeave={e => e.currentTarget.style.background = 'rgba(255,255,255,0.08)'}
           >
             Sign out

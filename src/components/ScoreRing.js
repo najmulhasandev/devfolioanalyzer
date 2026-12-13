@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 
 const scoreColor = (s) => {
   if (s >= 80) return '#22c55e';
-  if (s >= 60) return '#f59e0b';
+  if (s >= 60) return '#f5c542';
   if (s >= 40) return '#ff6b35';
   return '#ef4444';
 };

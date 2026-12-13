@@ -90,7 +90,8 @@ export default function Footer() {
 
 const styles = {
   footer: {
-    background: '#1f2937',
+    background: '#080a0e',
+    borderTop: '1px solid #1c2027',
     padding: '60px 24px 0',
     marginTop: 'auto',
   },
@@ -137,12 +138,12 @@ const styles = {
   footerLink: {
     background: 'none', border: 'none', cursor: 'pointer',
     fontSize: 14, color: 'rgba(255,255,255,0.55)',
-    textAlign: 'left', padding: 0, fontFamily: 'Poppins, sans-serif',
+    textAlign: 'left', padding: 0, fontFamily: 'Inter, sans-serif',
     transition: 'color 0.15s',
   },
   footerLinkA: {
     fontSize: 14, color: 'rgba(255,255,255,0.55)',
-    textDecoration: 'none', fontFamily: 'Poppins, sans-serif',
+    textDecoration: 'none', fontFamily: 'Inter, sans-serif',
     transition: 'color 0.15s',
   },
   bottomBar: {
@@ -151,7 +152,7 @@ const styles = {
     display: 'flex', alignItems: 'center', justifyContent: 'space-between',
     flexWrap: 'wrap', gap: 8,
     fontSize: 13, color: 'rgba(255,255,255,0.3)',
-    fontFamily: 'Poppins, sans-serif',
+    fontFamily: 'Inter, sans-serif',
   },
   bottomRight: { color: 'rgba(255,255,255,0.3)' },
 };
