@@ -48,7 +48,7 @@ export default function Home() {
 
           <h1 style={{ ...fade, ...styles.heroTitle, transitionDelay: '0.1s' }} data-fade>
            Analyze Your Developer Portfolio & Github
-             <span style={{ display: 'block', color: '#f59e0b', marginTop: 4 }}>
+             <span style={{ display: 'block', color: '#f5c542', marginTop: 4 }}>
             Like a Recruiter
            </span>
             </h1>
@@ -107,16 +107,16 @@ export default function Home() {
                 <svg width="100%" height="72" viewBox="0 0 300 72" preserveAspectRatio="none">
                   <defs>
                     <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="#f59e0b" stopOpacity="0.28"/>
-                      <stop offset="100%" stopColor="#f59e0b" stopOpacity="0"/>
+                      <stop offset="0%" stopColor="#f5c542" stopOpacity="0.28"/>
+                      <stop offset="100%" stopColor="#f5c542" stopOpacity="0"/>
                     </linearGradient>
                   </defs>
-                  <path d="M0,55 C40,50 80,26 120,30 C160,34 200,10 240,14 C265,16 282,12 300,6" stroke="#f59e0b" strokeWidth="2.2" fill="none"/>
+                  <path d="M0,55 C40,50 80,26 120,30 C160,34 200,10 240,14 C265,16 282,12 300,6" stroke="#f5c542" strokeWidth="2.2" fill="none"/>
                   <path d="M0,55 C40,50 80,26 120,30 C160,34 200,10 240,14 C265,16 282,12 300,6 L300,72 L0,72Z" fill="url(#hg)"/>
                 </svg>
               </div>
               {[
-                { initials: 'NJ', name: '@najmulhasandev',    score: 91, pct: '91%', bg: '#f59e0b' },
+                { initials: 'NJ', name: '@najmulhasandev',    score: 91, pct: '91%', bg: '#f5c542' },
                 { initials: 'PR', name: '@ProgrammingHero1', score: 78, pct: '78%', bg: '#6366f1' },
               ].map(r => (
                 <div key={r.name} style={styles.mockRow}>
@@ -216,9 +216,9 @@ const features = [
   {
     title: 'GitHub Score',
     desc: 'Get a comprehensive score based on repos, stars, commits, contribution activity, and more.',
-    iconBg: 'rgba(245,158,11,0.10)',
+    iconBg: 'rgba(245,197,66,0.10)',
     icon: (
-      <svg width="22" height="22" fill="none" stroke="#f59e0b" strokeWidth="2" viewBox="0 0 24 24">
+      <svg width="22" height="22" fill="none" stroke="#f5c542" strokeWidth="2" viewBox="0 0 24 24">
         <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
       </svg>
     ),
@@ -263,7 +263,7 @@ const steps = [
     title: 'Enter Username',
     desc: 'Type in any GitHub username — yours or someone else\'s — to get started instantly.',
     icon: (
-      <svg width="26" height="26" fill="none" stroke="#f59e0b" strokeWidth="2" viewBox="0 0 24 24">
+      <svg width="26" height="26" fill="none" stroke="#f5c542" strokeWidth="2" viewBox="0 0 24 24">
         <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
         <circle cx="12" cy="7" r="4"/>
       </svg>
@@ -297,9 +297,9 @@ const steps = [
 /* ── Styles ── */
 const styles = {
   page: {
-    background: 'linear-gradient(145deg, #ede8df 0%, #e8ddd0 40%, #dfd3c0 100%)',
+    background: 'radial-gradient(60% 55% at 28% 40%, rgba(245,197,66,0.10), transparent 70%), #05070a',
     minHeight: '100vh',
-    fontFamily: 'Poppins, sans-serif',
+    fontFamily: 'Inter, sans-serif',
   },
   inner: { maxWidth: 1080, margin: '0 auto' },
 
@@ -315,7 +315,7 @@ const styles = {
 },
   heroBlob1: {
     position: 'absolute', width: 500, height: 500, borderRadius: '50%',
-    background: 'radial-gradient(circle, rgba(245,158,11,0.12) 0%, transparent 68%)',
+    background: 'radial-gradient(circle, rgba(245,197,66,0.12) 0%, transparent 68%)',
     top: -120, right: -80, pointerEvents: 'none',
   },
   heroBlob2: {
@@ -337,15 +337,15 @@ const styles = {
   fontWeight: 600,
   letterSpacing: '0.02em',
 
-  color: '#b45309',
+  color: '#f5c542',
 
-  background: 'linear-gradient(135deg, rgba(245,158,11,0.18), rgba(251,191,36,0.10))',
-  border: '1px solid rgba(245,158,11,0.35)',
+  background: 'linear-gradient(135deg, rgba(245,197,66,0.18), rgba(251,191,36,0.10))',
+  border: '1px solid rgba(245,197,66,0.35)',
 
   boxShadow: `
     inset 0 0 0 1px rgba(255,255,255,0.15),
-    0 4px 12px rgba(245,158,11,0.20),
-    0 0 24px rgba(245,158,11,0.12)
+    0 4px 12px rgba(245,197,66,0.20),
+    0 0 24px rgba(245,197,66,0.12)
   `,
 
   backdropFilter: 'blur(6px)',
@@ -358,70 +358,70 @@ badgeDot: {
   width: 8,
   height: 8,
   borderRadius: '50%',
-  background: '#f59e0b',
+  background: '#f5c542',
   flexShrink: 0,
 
   boxShadow: `
-    0 0 6px #f59e0b,
-    0 0 12px rgba(245,158,11,0.7),
-    0 0 20px rgba(245,158,11,0.5)
+    0 0 6px #f5c542,
+    0 0 12px rgba(245,197,66,0.7),
+    0 0 20px rgba(245,197,66,0.5)
   `,
 
   animation: 'pulseGlow 2s ease-in-out infinite',
 },
   heroTitle: {
     fontSize: 'clamp(32px, 4.5vw, 52px)',
-    fontWeight: 700, color: '#1a1a1a', lineHeight: 1.18,
+    fontWeight: 700, color: '#f3f3f5', lineHeight: 1.18,
     marginBottom: 25, letterSpacing: '-0.5px',
   },
   heroSub: {
-    fontSize: 16, color: '#6b7280', lineHeight: 1.72, marginBottom: 25,
+    fontSize: 16, color: '#8a8f98', lineHeight: 1.72, marginBottom: 25,
   },
   heroBtns: { display: 'flex', gap: 12, flexWrap: 'wrap', marginBottom: 25 },
 
   primaryBtn: {
     display: 'inline-flex', alignItems: 'center', gap: 8,
     padding: '13px 26px', borderRadius: 12, border: 'none',
-    background: 'linear-gradient(135deg, #f59e0b, #d97706)',
-    color: 'white', fontSize: 14.5, fontWeight: 600, cursor: 'pointer',
-    boxShadow: '0 6px 20px rgba(245,158,11,0.38)',
+    background: 'linear-gradient(135deg, #f5c542, #e0a91f)',
+    color: '#111', fontSize: 14.5, fontWeight: 600, cursor: 'pointer',
+    boxShadow: '0 6px 20px rgba(245,197,66,0.38)',
     transition: 'transform 0.18s, box-shadow 0.18s',
-    fontFamily: 'Poppins, sans-serif',
+    fontFamily: 'Inter, sans-serif',
   },
   secondaryBtn: {
     padding: '13px 26px', borderRadius: 12,
-    border: '1.5px solid rgba(0,0,0,0.14)',
-    background: 'rgba(255,255,255,0.65)',
-    color: '#374151', fontSize: 14.5, fontWeight: 600, cursor: 'pointer',
-    transition: 'all 0.18s', fontFamily: 'Poppins, sans-serif',
+    border: '1px solid #2a2f38',
+    background: 'rgba(255,255,255,0.03)',
+    color: '#d2d5da', fontSize: 14.5, fontWeight: 600, cursor: 'pointer',
+    transition: 'all 0.18s', fontFamily: 'Inter, sans-serif',
   },
   statsRow: { display: 'flex', gap: 28, flexWrap: 'wrap' },
   statItem: {},
-  statVal:  { fontSize: 26, fontWeight: 700, color: '#f59e0b', letterSpacing: '-0.5px' },
-  statLabel:{ fontSize: 11.5, color: '#9ca3af', fontWeight: 500, marginTop: 1 },
+  statVal:  { fontSize: 26, fontWeight: 700, color: '#f5c542', letterSpacing: '-0.5px' },
+  statLabel:{ fontSize: 11.5, color: '#6c7078', fontWeight: 500, marginTop: 1 },
 
   /* preview card */
   previewCard: {
-    background: '#fff', borderRadius: 20,
-    boxShadow: '0 20px 60px rgba(100,60,10,0.16)',
+    background: '#0f1218', borderRadius: 20,
+    boxShadow: '0 20px 60px rgba(0,0,0,0.55)',
     overflow: 'hidden', width: 340, flexShrink: 0,
-    border: '1px solid rgba(0,0,0,0.07)',
+    border: '1px solid #1c2027',
   },
   previewBar: {
-    background: '#f9fafb', padding: '10px 16px',
+    background: '#0a0c10', padding: '10px 16px',
     display: 'flex', alignItems: 'center', gap: 6,
-    borderBottom: '1px solid #f0f0f0',
+    borderBottom: '1px solid #1c2027',
   },
-  previewDot: { width: 9, height: 9, borderRadius: '50%', background: '#e5e7eb' },
-  previewUrl: { fontSize: 10.5, color: '#9ca3af', marginLeft: 4, fontFamily: 'monospace' },
+  previewDot: { width: 9, height: 9, borderRadius: '50%', background: '#2a2f38' },
+  previewUrl: { fontSize: 10.5, color: '#6c7078', marginLeft: 4, fontFamily: 'monospace' },
   previewBody:{ padding: 18, display: 'flex', flexDirection: 'column', gap: 13 },
   mockKpiRow: { display: 'flex', gap: 8 },
   mockKpi: {
-    flex: 1, background: '#fef9f0', borderRadius: 10, padding: '9px 10px', textAlign: 'center',
+    flex: 1, background: '#0a0c10', borderRadius: 10, padding: '9px 10px', textAlign: 'center',
   },
-  mockKpiVal:  { fontSize: 18, fontWeight: 700, color: '#f59e0b', letterSpacing: '-0.5px' },
-  mockKpiLabel:{ fontSize: 9.5, color: '#9ca3af', marginTop: 1 },
-  mockChart:   { background: '#fef9f0', borderRadius: 10, padding: '6px 4px 0', overflow: 'hidden' },
+  mockKpiVal:  { fontSize: 18, fontWeight: 700, color: '#f5c542', letterSpacing: '-0.5px' },
+  mockKpiLabel:{ fontSize: 9.5, color: '#6c7078', marginTop: 1 },
+  mockChart:   { background: '#0a0c10', borderRadius: 10, padding: '6px 4px 0', overflow: 'hidden' },
   mockRow:     { display: 'flex', alignItems: 'center', gap: 9 },
   mockAva: {
     width: 30, height: 30, borderRadius: '50%', color: '#fff',
@@ -429,34 +429,34 @@ badgeDot: {
     fontSize: 10.5, fontWeight: 700, flexShrink: 0,
   },
   mockInfo:    { flex: 1 },
-  mockName:    { fontSize: 11.5, fontWeight: 600, color: '#374151', marginBottom: 3 },
-  mockBar:     { height: 5, background: '#f0f0f0', borderRadius: 3, overflow: 'hidden' },
-  mockBarFill: { height: '100%', background: 'linear-gradient(90deg, #f59e0b, #d97706)', borderRadius: 3 },
-  mockScore:   { fontSize: 12.5, fontWeight: 700, color: '#f59e0b', width: 24, textAlign: 'right' },
+  mockName:    { fontSize: 11.5, fontWeight: 600, color: '#d2d5da', marginBottom: 3 },
+  mockBar:     { height: 5, background: '#1c2027', borderRadius: 3, overflow: 'hidden' },
+  mockBarFill: { height: '100%', background: 'linear-gradient(90deg, #f5c542, #e0a91f)', borderRadius: 3 },
+  mockScore:   { fontSize: 12.5, fontWeight: 700, color: '#f5c542', width: 24, textAlign: 'right' },
 
   /* features */
-  featuresSection: { padding: '30px 48px', background: '#fff' },
+  featuresSection: { padding: '30px 48px', background: '#080a0e' },
   sectionTag: {
     display: 'inline-block',
-    background: 'rgba(245,158,11,0.10)',
-    color: '#92400e', fontSize: 11, fontWeight: 700,
+    background: 'rgba(245,197,66,0.10)',
+    color: '#f5c542', fontSize: 11, fontWeight: 700,
     padding: '4px 13px', borderRadius: 99, marginBottom: 16,
     textTransform: 'uppercase', letterSpacing: '0.1em',
   },
   sectionTitle: {
     fontSize: 'clamp(26px, 3.5vw, 38px)',
-    fontWeight: 700, color: '#1a1a1a', marginBottom: 12, letterSpacing: '-0.4px',
+    fontWeight: 700, color: '#f3f3f5', marginBottom: 12, letterSpacing: '-0.4px',
   },
   sectionSub: {
-    fontSize: 15.5, color: '#6b7280', lineHeight: 1.7, marginBottom: 50, maxWidth: 540,
+    fontSize: 15.5, color: '#8a8f98', lineHeight: 1.7, marginBottom: 50, maxWidth: 540,
   },
   featGrid: {
     display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 22,
   },
   featCard: {
-    background: '#fff', borderRadius: 18, padding: '26px 22px',
-    border: '1.5px solid #f0f0f0',
-    boxShadow: '0 2px 12px rgba(0,0,0,0.04)',
+    background: '#0f1218', borderRadius: 18, padding: '26px 22px',
+    border: '1px solid #1c2027',
+    boxShadow: '0 10px 30px rgba(0,0,0,0.35)',
     transition: 'transform 0.2s, box-shadow 0.2s',
     cursor: 'default',
   },
@@ -464,44 +464,44 @@ badgeDot: {
     width: 48, height: 48, borderRadius: 13,
     display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16,
   },
-  featTitle: { fontSize: 16, fontWeight: 700, color: '#1a1a1a', marginBottom: 9, letterSpacing: '-0.2px' },
-  featDesc:  { fontSize: 13.5, color: '#6b7280', lineHeight: 1.68 },
+  featTitle: { fontSize: 16, fontWeight: 700, color: '#f3f3f5', marginBottom: 9, letterSpacing: '-0.2px' },
+  featDesc:  { fontSize: 13.5, color: '#8a8f98', lineHeight: 1.68 },
 
   /* how it works */
-  howSection: { padding: '96px 48px', background: 'linear-gradient(180deg, #fef9f2 0%, #fff 100%)' },
+  howSection: { padding: '96px 48px', background: 'linear-gradient(180deg, #05070a 0%, #080a0e 100%)' },
   stepsGrid: {
     display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
     gap: 22, position: 'relative',
   },
   stepCard: {
-    background: '#fff', borderRadius: 18, padding: '30px 26px',
-    boxShadow: '0 4px 20px rgba(100,60,10,0.07)',
+    background: '#0f1218', borderRadius: 18, padding: '30px 26px',
+    boxShadow: '0 10px 30px rgba(0,0,0,0.35)',
     position: 'relative', textAlign: 'center',
-    border: '1.5px solid rgba(245,158,11,0.10)',
+    border: '1.5px solid rgba(245,197,66,0.10)',
   },
   stepNum: {
-    fontSize: 44, fontWeight: 700, color: 'rgba(245,158,11,0.13)',
+    fontSize: 44, fontWeight: 700, color: 'rgba(245,197,66,0.13)',
     lineHeight: 1, marginBottom: 12, letterSpacing: '-2px',
   },
   stepIcon: {
     width: 56, height: 56, borderRadius: '50%',
-    background: 'linear-gradient(135deg, #fef3c7, #fde68a)',
+    background: 'linear-gradient(135deg, rgba(245,197,66,0.25), rgba(245,197,66,0.08))',
     display: 'flex', alignItems: 'center', justifyContent: 'center',
     margin: '0 auto 18px',
   },
-  stepTitle: { fontSize: 17, fontWeight: 700, color: '#1a1a1a', marginBottom: 9, letterSpacing: '-0.2px' },
-  stepDesc:  { fontSize: 13.5, color: '#6b7280', lineHeight: 1.68 },
+  stepTitle: { fontSize: 17, fontWeight: 700, color: '#f3f3f5', marginBottom: 9, letterSpacing: '-0.2px' },
+  stepDesc:  { fontSize: 13.5, color: '#8a8f98', lineHeight: 1.68 },
   stepArrow: {
     position: 'absolute', right: -13, top: '50%', transform: 'translateY(-50%)',
-    fontSize: 22, color: '#f59e0b', fontWeight: 700, zIndex: 1,
+    fontSize: 22, color: '#f5c542', fontWeight: 700, zIndex: 1,
   },
 
   /* cta */
-  ctaSection: { padding: '96px 48px', background: '#1a1a1a' },
+  ctaSection: { padding: '96px 48px', background: '#080a0e' },
   ctaInner:   { maxWidth: 620, margin: '0 auto', textAlign: 'center', position: 'relative' },
   ctaGlow: {
     position: 'absolute', width: 440, height: 440, borderRadius: '50%',
-    background: 'radial-gradient(circle, rgba(245,158,11,0.14) 0%, transparent 70%)',
+    background: 'radial-gradient(circle, rgba(245,197,66,0.14) 0%, transparent 70%)',
     top: '50%', left: '50%', transform: 'translate(-50%,-50%)', pointerEvents: 'none',
   },
   ctaTitle: {
@@ -513,11 +513,11 @@ badgeDot: {
   ctaBtn:  {
     display: 'inline-flex', alignItems: 'center', gap: 10,
     padding: '14px 32px', borderRadius: 13, border: 'none',
-    background: 'linear-gradient(135deg, #f59e0b, #d97706)',
-    color: 'white', fontSize: 15, fontWeight: 600, cursor: 'pointer',
-    boxShadow: '0 8px 28px rgba(245,158,11,0.38)',
+    background: 'linear-gradient(135deg, #f5c542, #e0a91f)',
+    color: '#111', fontSize: 15, fontWeight: 600, cursor: 'pointer',
+    boxShadow: '0 8px 28px rgba(245,197,66,0.38)',
     transition: 'transform 0.18s, box-shadow 0.18s',
-    fontFamily: 'Poppins, sans-serif', position: 'relative',
+    fontFamily: 'Inter, sans-serif', position: 'relative',
   },
   ctaNote: {
     marginTop: 16, fontSize: 12.5, color: 'rgba(255,255,255,0.30)', position: 'relative',

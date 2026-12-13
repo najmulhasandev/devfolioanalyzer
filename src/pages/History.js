@@ -117,7 +117,7 @@ export default function History() {
         <div className="glass-card fade-up" style={s.emptyCard}>
           <div style={s.emptyGlow} />
           <div style={s.emptyIconRing}>
-            <svg width="26" height="26" fill="none" stroke="#f59e0b" strokeWidth="1.8" viewBox="0 0 24 24">
+            <svg width="26" height="26" fill="none" stroke="#f5c542" strokeWidth="1.8" viewBox="0 0 24 24">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
               <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
             </svg>
@@ -249,12 +249,12 @@ const s = {
   pageHeader: { display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' },
   breadcrumb: { fontFamily: 'monospace, sans-serif', fontSize: 11, fontWeight: 600, color: 'var(--text-300)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 4 },
   title: { fontFamily: 'Syne, sans-serif', fontSize: 30, fontWeight: 800, color: 'var(--text-900)', letterSpacing: '-0.03em' },
-  sub: { fontSize: 13.5, color: 'var(--text-500)', marginTop: 4, fontFamily: 'Poppins, sans-serif' },
+  sub: { fontSize: 13.5, color: 'var(--text-500)', marginTop: 4, fontFamily: 'Inter, sans-serif' },
 
   sortWrap: {
     display: 'flex', alignItems: 'center', gap: 8,
     padding: '0 14px', height: 40, borderRadius: 12,
-    background: 'rgba(255,255,255,0.7)', border: '1.5px solid var(--card-border)',
+    background: 'rgba(255,255,255,0.03)', border: '1px solid var(--card-border)',
     backdropFilter: 'blur(8px)',
   },
   sortSelect: {
@@ -274,15 +274,15 @@ const s = {
   emptyCard: { padding: '56px 48px', textAlign: 'center', maxWidth: 460, margin: '0 auto', position: 'relative', overflow: 'hidden' },
   emptyGlow: {
     position: 'absolute', width: 280, height: 280, borderRadius: '50%', pointerEvents: 'none',
-    background: 'radial-gradient(circle, rgba(245,158,11,0.1) 0%, transparent 70%)',
+    background: 'radial-gradient(circle, rgba(245,197,66,0.1) 0%, transparent 70%)',
     top: '50%', left: '50%', transform: 'translate(-50%,-50%)',
   },
   emptyIconRing: {
     width: 64, height: 64, borderRadius: '50%', margin: '0 auto 22px', position: 'relative',
-    background: 'rgba(245,158,11,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center',
+    background: 'rgba(245,197,66,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center',
   },
   emptyTitle: { fontFamily: 'Syne, sans-serif', fontSize: 22, fontWeight: 800, color: 'var(--text-900)', marginBottom: 12 },
-  emptySub: { fontSize: 13.5, color: 'var(--text-500)', lineHeight: 1.7, marginBottom: 28, fontFamily: 'Poppins, sans-serif', maxWidth: 360, margin: '0 auto 28px' },
+  emptySub: { fontSize: 13.5, color: 'var(--text-500)', lineHeight: 1.7, marginBottom: 28, fontFamily: 'Inter, sans-serif', maxWidth: 360, margin: '0 auto 28px' },
 
   /* cards */
   grid: { display: 'flex', flexDirection: 'column', gap: 10 },
@@ -295,7 +295,7 @@ const s = {
     textDecoration: 'none', transition: 'color 0.2s',
   },
   aiPill: {
-    background: 'rgba(245,158,11,0.1)', color: '#92400e',
+    background: 'rgba(245,197,66,0.1)', color: '#f5c542',
     fontFamily: 'monospace, sans-serif', fontSize: 10.5, fontWeight: 700,
     padding: '2px 8px', borderRadius: 20,
   },
@@ -311,7 +311,7 @@ const s = {
   },
   insightRow: { display: 'flex', flexDirection: 'column', gap: 3 },
   insightItem: { display: 'flex', gap: 6, alignItems: 'flex-start' },
-  insightText: { fontFamily: 'Poppins, sans-serif', fontSize: 12, color: 'var(--text-500)', lineHeight: 1.5 },
+  insightText: { fontFamily: 'Inter, sans-serif', fontSize: 12, color: 'var(--text-500)', lineHeight: 1.5 },
 
   cardRight: { display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 9, flexShrink: 0 },
   scoreBig: { fontFamily: 'Syne, sans-serif', fontSize: 24, fontWeight: 800, lineHeight: 1, letterSpacing: '-0.02em' },
