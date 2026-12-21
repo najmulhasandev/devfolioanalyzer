@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import api from '../utils/api';
 import AnalysisResult from '../components/AnalysisResult';
 import Spinner from '../components/Spinner';
+import QuotaGate from '../components/QuotaGate';
 import { useAuth } from '../context/AuthContext';
 
 const GithubIcon = () => (
@@ -82,6 +83,14 @@ export default function Analyze() {
   const [loading, setLoading]               = useState(false);
   const [result, setResult]                 = useState(null);
   const [error, setError]                   = useState('');
+  const [quota, setQuota]                   = useState(null);
+
+  const refreshQuota = () =>
+    api.get('/api/quota').then((res) => setQuota(res.data)).catch(() => {});
+
+  useEffect(() => {
+    refreshQuota();
+  }, []);
 
   useEffect(() => {
     const u = searchParams.get('user');
@@ -112,9 +121,10 @@ export default function Analyze() {
       const res = await api.post('/api/analysis/run', payload);
       setResult(res.data);
     } catch (err) {
-      setError(err.response?.data?.error || err.message);
+      if (err.data?.code !== 'QUOTA_EXCEEDED') setError(err.message);
     } finally {
       setLoading(false);
+      refreshQuota();
     }
   };
 
@@ -183,13 +193,15 @@ export default function Analyze() {
     {error && <div style={s.errorBox}>{error}</div>}
 
     <div style={s.formFooter}>
-      <button type="submit" disabled={loading} className="btn-primary">
+      <button type="submit" disabled={loading || quota?.remaining === 0} className="btn-primary">
         {loading ? <Spinner size={16} color="#111" /> : 'Analyze Profile'}
       </button>
     </div>
 
   </div>
 </form>
+
+      <QuotaGate quota={quota} onRefill={setQuota} />
 
       {loading && <LoadingSteps />}
       {result && !loading && <AnalysisResult result={result} />}
