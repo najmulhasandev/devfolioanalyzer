@@ -22,7 +22,9 @@ api.interceptors.response.use(
       err.response?.data?.message ||
       err.message ||
       'Something went wrong';
-    return Promise.reject(new Error(message));
+    return Promise.reject(
+      Object.assign(new Error(message), { status: err.response?.status, data: err.response?.data })
+    );
   }
 );
 
